@@ -1,0 +1,25 @@
+
+> Configure project :
+Fabric Loom: 1.19.7
+
+> Task :compileJava
+C:\Users\User\scoop\apps\gradle\current\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.13.2\48b8230771e573b54ce6e867a9001e75977fe78e\gson-2.13.2.jar(/com/google/gson/GsonBuilder.class): warning: [classfile] Cannot find annotation method 'replacement()' in type 'InlineMe': class file for com.google.errorprone.annotations.InlineMe not found
+C:\Users\User\scoop\apps\gradle\current\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.13.2\48b8230771e573b54ce6e867a9001e75977fe78e\gson-2.13.2.jar(/com/google/gson/GsonBuilder.class): warning: [classfile] Cannot find annotation method 'imports()' in type 'InlineMe'
+C:\Users\User\Desktop\ZeroBox\ZeroPl\zerobossevent\src\main\java\dev\zeroboss\zeroevent\command\ZeroEventCommands.java:22: warning: [deprecation] require(@org.jetbrains.annotations.NotNull String,int) in Permissions has been deprecated
+							.requires(Permissions.require(general.startPermission, general.startPermissionLevel))
+							                     ^
+C:\Users\User\Desktop\ZeroBox\ZeroPl\zerobossevent\src\main\java\dev\zeroboss\zeroevent\command\ZeroEventCommands.java:25: warning: [deprecation] require(@org.jetbrains.annotations.NotNull String,int) in Permissions has been deprecated
+							.requires(Permissions.require(general.startPermission, general.startPermissionLevel))
+							                     ^
+C:\Users\User\Desktop\ZeroBox\ZeroPl\zerobossevent\src\main\java\dev\zeroboss\zeroevent\command\ZeroEventCommands.java:28: warning: [deprecation] require(@org.jetbrains.annotations.NotNull String,int) in Permissions has been deprecated
+							.requires(Permissions.require(general.startPermission, general.startPermissionLevel))
+							                     ^
+C:\Users\User\Desktop\ZeroBox\ZeroPl\zerobossevent\src\main\java\dev\zeroboss\zeroevent\command\ZeroEventCommands.java:31: warning: [deprecation] require(@org.jetbrains.annotations.NotNull String,int) in Permissions has been deprecated
+							.requires(Permissions.require(general.startPermission, general.startPermissionLevel))
+							                     ^
+6 warnings
+
+[Incubating] Problems report is available at: file:///C:/Users/User/Desktop/ZeroBox/ZeroPl/zerobossevent/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 8s
+1 actionable task: 1 executed
